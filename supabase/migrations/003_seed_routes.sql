@@ -1,0 +1,15 @@
+insert into routes (route_number, name, stage_names, stage_ids, base_fare_min, base_fare_max, peak_multiplier, rain_multiplier, confidence_score, corroboration_count) values
+('23', 'Kawangware - CBD via Dagoretti', ARRAY['Kawangware','Dagoretti Corner','Adams Arcade','Ngong Road','CBD'], ARRAY[]::uuid[], 50, 60, 1.4, 1.6, 0.8, 12),
+('46', 'Kawangware - CBD via Kangemi', ARRAY['Kawangware','Kangemi','Westlands','CBD'], ARRAY[]::uuid[], 50, 60, 1.4, 1.6, 0.8, 10),
+('111', 'CBD - Ruai via Eastleigh', ARRAY['CBD','Muthurwa','Eastleigh','Kayole','Ruai'], ARRAY[]::uuid[], 80, 100, 1.5, 1.8, 0.75, 8),
+('58', 'CBD - Langata via South B', ARRAY['CBD','South B','South C','Langata'], ARRAY[]::uuid[], 60, 70, 1.3, 1.5, 0.7, 6),
+('105', 'CBD - Roysambu via Kasarani', ARRAY['CBD','Eastleigh','Kasarani','Roysambu'], ARRAY[]::uuid[], 70, 80, 1.4, 1.6, 0.75, 7),
+('9', 'CBD - Ruai via Embakasi', ARRAY['CBD','Industrial Area','Embakasi','Ruai'], ARRAY[]::uuid[], 80, 100, 1.4, 1.7, 0.65, 5),
+('34', 'CBD - Githurai via Eastleigh', ARRAY['CBD','Gikomba','Eastleigh','Githurai'], ARRAY[]::uuid[], 70, 90, 1.4, 1.6, 0.7, 6),
+('2', 'CBD - Highridge via Westlands', ARRAY['CBD','Westlands','Parklands','Highridge'], ARRAY[]::uuid[], 50, 60, 1.3, 1.5, 0.8, 9),
+('44', 'CBD - Umoja via Donholm', ARRAY['CBD','Muthurwa','Gikomba','Donholm','Umoja'], ARRAY[]::uuid[], 70, 80, 1.4, 1.6, 0.7, 7),
+('60', 'CBD - Karen via Ngong Road', ARRAY['CBD','Ngong Road','Adams Arcade','Karen'], ARRAY[]::uuid[], 80, 100, 1.3, 1.5, 0.75, 8),
+('237', 'CBD - Rongai', ARRAY['CBD','South C','Langata','Rongai'], ARRAY[]::uuid[], 100, 120, 1.4, 1.8, 0.7, 5),
+('126', 'CBD - Githurai 45 via Thika Road', ARRAY['CBD','Kasarani','Thika Road Mall','Githurai'], ARRAY[]::uuid[], 60, 80, 1.4, 1.6, 0.75, 6),
+('33', 'CBD - Juja via Ruiru', ARRAY['CBD','Kasarani','Ruiru','Juja'], ARRAY[]::uuid[], 100, 130, 1.4, 1.7, 0.65, 4),
+('100', 'CBD - Mlolongo via Industrial Area', ARRAY['CBD','Industrial Area','Mlolongo'], ARRAY[]::uuid[], 80, 100, 1.4, 1.6, 0.6, 4);
